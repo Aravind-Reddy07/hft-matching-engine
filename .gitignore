@@ -1,0 +1,50 @@
+# ===== Build artifacts =====
+/build/
+/cmake-build-*/
+out/
+
+# ===== CMake =====
+CMakeCache.txt
+CMakeFiles/
+Makefile
+cmake_install.cmake
+compile_commands.json
+CTestTestfile.cmake
+_deps/
+
+# ===== Binaries / objects =====
+*.o
+*.obj
+*.a
+*.so
+*.dll
+*.dylib
+*.exe
+
+# ===== Ninja =====
+.ninja_deps
+.ninja_log
+
+# ===== Logs / output =====
+*.log
+*.out
+*.csv
+!data/*.csv
+
+# ===== Testing =====
+Testing/
+GoogleTest*/
+
+# ===== Editor / OS =====
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# ===== Benchmark results =====
+*.json
+!package.json
